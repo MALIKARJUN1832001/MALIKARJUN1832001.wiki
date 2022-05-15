@@ -1,3 +1,7 @@
-# Welcome to the MALIKARJUN1832001 wiki!
+# Welcome to the D4 wiki!
+****
+|Sl.No| Name | Hobbies | Contact | Branch | Photo |
+|1.| Shivakumar | Playing Cricket, Bike Riding | 7338588629 | EEE |
+|2.| Shreya.Annaso.Hegade | Crafts, Art | 7022722850 | CSE |
+|3.| Sharwari.Manoj.Kale | Dancing, Travelling | 8792125834 | ECE |
 
-## Reedy
